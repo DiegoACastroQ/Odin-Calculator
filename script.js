@@ -52,6 +52,9 @@ if (type === "number") {
         button.textContent = btn.text;
         button.classList.add("numericButton");
         button.dataset.type = btn.type;
+        if (btn.text === "0") {
+            button.classList.add("zeroButton");
+        }
         buttonContainer.buttonsContainer.numberButtons.appendChild(button);
         buttonContainer.buttonGrid.push(button);
 
